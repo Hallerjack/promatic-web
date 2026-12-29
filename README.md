@@ -2,6 +2,14 @@
 
 Sitio web corporativo para **Promatic Media**, empresa especializada en el diseño e implementación de infraestructura tecnológica inteligente, analítica comercial, domótica y telemetría corporativa.
 
+### Notas 2.1
+
+- Modificaciones de Casos de Éxito
+- Implementación de galería de fotos
+- Reorganización y arquitectura de información
+- Revisión de textos y redacción
+- Implementación de nuevas secciones
+
 ## Características Principales
 
 - **Diseño Responsivo y Moderno:** Interfaz fluida adaptable a dispositivos móviles, tablets y pantallas de escritorio.
@@ -14,8 +22,8 @@ Sitio web corporativo para **Promatic Media**, empresa especializada en el dise�
 
 ## Stack Tecnológico
 
-- **Frontend:** HTML5, CSS3 (Custom Properties, Flexbox, Grid), Vanilla JavaScript (ES6+).
-- **Backend:** PHP 8.x (Procesamiento de correos y validación de seguridad).
+- **Frontend:** HTML5, CSS3, JavaScript.
+- **Backend:** PHP 8.x (Forms)
 - **Librerías & APIs:**
   - [AOS (Animate On Scroll)](https://michalsnik.github.io/aos/)
   - [FontAwesome 6](https://fontawesome.com/)
@@ -27,7 +35,6 @@ Sitio web corporativo para **Promatic Media**, empresa especializada en el dise�
 web_promaticmedia/
 ├── index.html                 # Vista principal de la Landing Page
 ├── enviar.php                 # Lógica de procesamiento y envío de correos
-├── config.local.example.php   # Plantilla de variables de entorno para PHP
 ├── assets/
 │   ├── css/
 │   │   └── style.css          # Hoja de estilos principal (Metodología BEM)
@@ -39,21 +46,8 @@ web_promaticmedia/
 ## Instalación y Configuración Local
 
 Para visualizar el diseño del sitio, basta con abrir el archivo `index.html` en tu navegador o usar extensiones como *Live Server* en VS Code. 
-
 Sin embargo, **para que el formulario de contacto funcione**, necesitas un entorno con servidor PHP (como XAMPP, MAMP, Laragon o Docker).
 
-### Configuración del Formulario (Cloudflare Turnstile & PHP)
-
-1. Clona el repositorio en la carpeta pública de tu servidor local (ej. `htdocs`).
-2. Duplica el archivo de configuración de ejemplo:
-   ```bash
-   cp config.local.example.php config.local.php
-   ```
-3. Edita el nuevo archivo `config.local.php`:
-   - Agrega tu **Secret Key** proporcionada por el panel de Cloudflare Turnstile.
-   - Configura el remitente del correo electrónico.
-4. *Nota de Seguridad:* El archivo `config.local.php` **nunca** debe ser subido al repositorio (asegúrate de que esté incluido en tu archivo `.gitignore`).
-5. En el archivo `index.html`, asegúrate de actualizar el atributo `data-sitekey` en el contenedor del captcha con tu clave pública de Cloudflare.
 
 ## Arquitectura CSS (Metodología BEM)
 
